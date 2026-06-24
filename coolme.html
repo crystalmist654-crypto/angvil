@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rupsha | ANGVIL</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg1:#081120;
+--bg2:#1B1035;
+--cyan:#00D4FF;
+--violet:#8B5CF6;
+--white:#F8FAFC;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(-45deg,var(--bg1),var(--bg2),#0c1c33,#241145);
+background-size:400% 400%;
+animation:gradientMove 15s ease infinite;
+color:var(--white);
+overflow-x:hidden;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+#particles{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+overflow:hidden;
+}
+
+.particle{
+position:absolute;
+background:white;
+border-radius:50%;
+opacity:.3;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+}
+to{
+transform:translateY(-100px);
+}
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+backdrop-filter:blur(10px);
+background:rgba(0,0,0,.15);
+z-index:999;
+}
+
+.logo{
+font-weight:800;
+letter-spacing:2px;
+color:var(--cyan);
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+}
+
+.hero h1{
+font-size:5rem;
+font-weight:800;
+background:linear-gradient(90deg,var(--cyan),var(--violet));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+margin-top:20px;
+max-width:700px;
+line-height:1.8;
+color:#d8d8d8;
+}
+
+.typing{
+font-size:1.4rem;
+margin-top:15px;
+color:var(--cyan);
+height:40px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 30px;
+border-radius:40px;
+text-decoration:none;
+color:white;
+background:linear-gradient(90deg,var(--cyan),var(--violet));
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px rgba(0,212,255,.5);
+}
+
+section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+line-height:2;
+color:#ddd;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.06);
+padding:25px;
+border-radius:20px;
+cursor:pointer;
+transition:.4s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px rgba(139,92,246,.4);
+}
+
+.card-content{
+max-height:0;
+overflow:hidden;
+transition:max-height .5s ease;
+color:#ccc;
+margin-top:10px;
+}
+
+.card.active .card-content{
+max-height:200px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+text-align:center;
+}
+
+.stat{
+background:rgba(255,255,255,.06);
+padding:30px;
+border-radius:20px;
+}
+
+.number{
+font-size:3rem;
+font-weight:800;
+color:var(--cyan);
+}
+
+.quote{
+max-width:700px;
+margin:auto;
+text-align:center;
+font-size:1.3rem;
+padding:40px;
+background:rgba(255,255,255,.05);
+border-radius:25px;
+}
+
+footer{
+text-align:center;
+padding:40px;
+color:#aaa;
+}
+
+.hidden{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:#111;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 30px var(--cyan);
+z-index:2000;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:3rem;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<nav>
+<div class="logo">ANGVIL</div>
+</nav>
+
+<section class="hero">
+<div>
+
+<h1>RUPSHA</h1>
+
+<div class="typing" id="typing"></div>
+
+<p>
+Creative student, singer, designer and coder.
+I enjoy learning new things, building projects,
+exploring music and turning imagination into reality.
+</p>
+
+<a href="https://youtube.com/@angvil-idol" class="btn">
+🎬 Visit My YouTube
+</a>
+
+</div>
+</section>
+
+<section>
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+Hello! I'm Rupsha, also known as ANGVIL. I love
+creating things, learning skills, exploring technology,
+making music, designing ideas and working on personal
+projects. I enjoy combining creativity and technology
+to bring ideas to life.
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Explore My World</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🎤 Singing</h3>
+<div class="card-content">
+Music is one of my favorite ways to express myself.
+</div>
+</div>
+
+<div class="card">
+<h3>💻 Coding</h3>
+<div class="card-content">
+I enjoy building websites and creating games.
+</div>
+</div>
+
+<div class="card">
+<h3>🎨 Design</h3>
+<div class="card-content">
+I love creating visuals and experimenting with ideas.
+</div>
+</div>
+
+<div class="card">
+<h3>🌍 Learning</h3>
+<div class="card-content">
+Languages, technology, creativity and more.
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Fun Facts</h2>
+
+<div class="stats">
+
+<div class="stat">
+<div class="number" data-target="10">0</div>
+Creative Skills
+</div>
+
+<div class="stat">
+<div class="number" data-target="6">0</div>
+Languages Learning
+</div>
+
+<div class="stat">
+<div class="number" data-target="100">0</div>
+Ideas Per Day 😆
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Current Projects</h2>
+
+<div class="about">
+🎮 Game Development<br><br>
+🎵 Beat Making<br><br>
+🎤 Vocal Practice<br><br>
+🌍 Language Learning
+</div>
+
+</section>
+
+<section>
+
+<div class="quote">
+✨ "Creativity is turning imagination into reality." ✨
+</div>
+
+</section>
+
+<footer>
+Rupsha • ANGVIL<br>
+Singer • Designer • Coder • Creator
+</footer>
+
+<div class="hidden" id="easter">
+✨ Future Creator Detected ✨
+</div>
+
+<script>
+
+const words=[
+"Singer",
+"Designer",
+"Coder",
+"Creator",
+"Dreamer"
+];
+
+let i=0;
+
+setInterval(()=>{
+document.getElementById("typing").textContent=words[i];
+i=(i+1)%words.length;
+},1500);
+
+document.querySelectorAll(".card").forEach(card=>{
+card.addEventListener("click",()=>{
+card.classList.toggle("active");
+});
+});
+
+const counters=document.querySelectorAll(".number");
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+
+let target=+entry.target.dataset.target;
+let count=0;
+
+let update=()=>{
+count+=Math.ceil(target/40);
+
+if(count<target){
+entry.target.textContent=count;
+requestAnimationFrame(update);
+}
+else{
+entry.target.textContent=target;
+}
+};
+
+update();
+}
+});
+});
+
+counters.forEach(c=>observer.observe(c));
+
+const particles=document.getElementById("particles");
+
+for(let i=0;i<70;i++){
+
+let p=document.createElement("div");
+
+p.classList.add("particle");
+
+let size=Math.random()*4+1;
+
+p.style.width=size+"px";
+p.style.height=size+"px";
+p.style.left=Math.random()*100+"%";
+p.style.animationDuration=(Math.random()*10+10)+"s";
+
+particles.appendChild(p);
+}
+
+let sequence="";
+const secret="ANGVIL";
+
+document.addEventListener("keydown",e=>{
+
+sequence+=e.key.toUpperCase();
+
+if(sequence.length>secret.length){
+sequence=sequence.slice(-secret.length);
+}
+
+if(sequence===secret){
+
+const popup=document.getElementById("easter");
+
+popup.style.display="block";
+
+setTimeout(()=>{
+popup.style.display="none";
+},2500);
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
